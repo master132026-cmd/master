@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASTER — متجر الكمبيوتر</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-bg"><div class="grid"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
+<!-- Mobile Nav -->
+<div class="mnav" id="mnav">
+  <button class="mcls" onclick="tnav()">✕</button>
+  <a href="#" style="animation-delay:.1s" onclick="tnav()">الرئيسية</a>
+  <a href="#cats" style="animation-delay:.2s" onclick="tnav()">التصنيفات</a>
+  <a href="products.html" style="animation-delay:.25s" onclick="tnav()">المنتجات</a>
+  <a href="#calc" style="animation-delay:.3s" onclick="tnav()">التقسيط</a>
+  <a href="#contact" style="animation-delay:.4s" onclick="tnav()">تواصل معنا</a>
+</div>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="ti">
+    <div>📞 <a href="tel:01007387372">01007387372</a><span style="margin:0 12px;opacity:.3">|</span>📍 القاهرة — مصر</div>
+    <div class="soc">
+      <a href="https://wa.me/201007387372" target="_blank">💬</a>
+      <a href="#" target="_blank">📘</a>
+      <a href="#" target="_blank">📸</a>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="ni">
+    <a class="nlogo" href="#">
+      <div class="ring">💎</div>
+      <div><span class="lt">MASTER</span><span class="ls">Computer Store</span></div>
+    </a>
+    <ul class="nlinks">
+      <li><a href="#" class="act">الرئيسية</a></li>
+      <li><a href="#cats">التصنيفات</a></li>
+      <li><a href="products.html">المنتجات</a></li>
+      <li><a href="#calc">التقسيط</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+    </ul>
+    <div class="nacts">
+      <button class="nbtn">🔍 بحث</button>
+      <button class="nbtn">🛒 السلة <span class="bdg">3</span></button>
+      <a class="nwa" href="https://wa.me/201007387372" target="_blank">💬 واتساب</a>
+    </div>
+    <button class="ham" onclick="tnav()">☰</button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hi-inner">
+    <div>
+      <div class="hi-badge"><span class="dot"></span>أفضل أسعار الكمبيوتر في مصر</div>
+      <h1><span class="dim">مرحباً بك في</span><br><span>MASTER</span><br><span class="dim" style="font-size:.7em">للكمبيوتر والتقنية</span></h1>
+      <p class="hi-sub">أجهزة لاب توب، ديسك توب، إكسسوارات، وقطع غيار بأفضل الأسعار وضمان معتمد — مع إمكانية التقسيط المريح لمدة 12 شهر.</p>
+      <div class="hi-ctas">
+        <a href="#cats" class="btnp">🛒 تسوق الآن</a>
+        <a href="#calc" class="btno">📊 احسب قسطك</a>
+      </div>
+      <div class="hi-stats">
+        <div class="hi-stat"><div class="num">+50</div><div class="lbl">منتج متاح</div></div>
+        <div class="hi-stat"><div class="num">+33</div><div class="lbl">عميل سعيد</div></div>
+        <div class="hi-stat"><div class="num">3</div><div class="lbl">شهر ضمان</div></div>
+      </div>
+    </div>
+    <div class="hi-vis">
+      <div class="hi-glow"></div>
+      <div style="position:relative">
+        <div class="hi-dev"><div class="sc"><span class="si">💻</span><span class="st">MASTER STORE</span></div></div>
+        <div class="hi-base"></div>
+      </div>
+      <div class="ftag t1"><div class="fv">i7 Gen 13</div><div class="fl">أحدث المعالجات</div></div>
+      <div class="ftag t2"><div class="fv">32 GB RAM</div><div class="fl">ذاكرة عالية</div></div>
+      <div class="ftag t3"><div class="fv">تقسيط 12 شهر</div><div class="fl">بدون فوائد مخفية</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Installment Calculator -->
+<section class="calcs" id="calc">
+  <div class="calci">
+    <div class="ci-info rv">
+      <div class="sh" style="text-align:right;margin-bottom:32px">
+        <div class="ey" style="justify-content:flex-start">حاسبة التقسيط</div>
+        <h2>اشتري دلوقتي<br>وادفع براحتك</h2>
+        <p style="margin:0">تقسيط مريح حتى 12 شهر على جميع المنتجات ب اقل بمقدم — احسب قسطك في ثانية</p>
+      </div>
+      <div class="cf">
+        <div class="cfeat rv" style="transition-delay:.1s"><span class="ico">💰</span><div class="tx"><strong>مقدم 25% فقط</strong>باقي المبلغ يتقسم على الشهور</div></div>
+        <div class="cfeat rv" style="transition-delay:.2s"><span class="ico">📅</span><div class="tx"><strong>حتى 12 شهر</strong>اختار المدة اللي تناسبك</div></div>
+        <div class="cfeat rv" style="transition-delay:.3s"><span class="ico">✅</span><div class="tx"><strong>موافقة فورية</strong>بدون تعقيدات ولا أوراق كتير</div></div>
+      </div>
+    </div>
+    <div class="mcc rv" style="transition-delay:.2s">
+      <div class="mcct">احسب قسطك الآن</div>
+      <div class="mf"><label>سعر الجهاز</label><div class="miw"><span class="mico">🏷️</span><input class="mi" type="number" id="mcp" placeholder="أدخل السعر بالجنيه" min="0"></div></div>
+      <div class="mf"><label>عدد الأشهر (1 – 12)</label><div class="miw"><span class="mico">📅</span><input class="mi" type="number" id="mcm" placeholder="مثال: 6" min="1" max="12"></div></div>
+      <button class="mb" onclick="mcc()">احسب القسط الشهري</button>
+      <div class="merr" id="mce"></div>
+      <div class="mres" id="mcr">
+        <div class="mdiv">النتيجة</div>
+        <div class="mr"><span class="ll">💰 المقدم (25%)</span><span class="vv" id="mcd">—<span class="cc"> ج</span></span></div>
+        <div class="mr hi"><span class="ll">💳 القسط الشهري</span><span class="vv" id="mcmo">—<span class="cc"> ج</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="cats" id="cats">
+  <div class="w">
+    <div class="sh rv"><div class="ey">تصنيفاتنا</div><h2>اختر ما يناسبك</h2><p>تشكيلة واسعة من أجهزة الكمبيوتر والإكسسوارات لكل الاحتياجات والميزانيات</p></div>
+    <div class="cat-grid" style="grid-template-columns:repeat(5,1fr)">
+      <a class="cat-card rv" href="products.html?cat=laptop" style="transition-delay:.05s"><span class="cico">💻</span><div class="cnm">لاب توب</div><div class="cct">12 منتج</div></a>
+      <a class="cat-card rv" href="products.html?cat=desktop" style="transition-delay:.1s"><span class="cico">🖥️</span><div class="cnm">كمبيوتر </div><div class="cct">4 منتجات</div></a>
+      <a class="cat-card rv" href="products.html?cat=motherboard" style="transition-delay:.15s"><span class="cico">🔌</span><div class="cnm">Motherboard</div><div class="cct">11 منتج</div></a>
+      <a class="cat-card rv" href="products.html?cat=monitor" style="transition-delay:.2s"><span class="cico">🖵</span><div class="cnm">شاشات</div><div class="cct">قريباً</div></a>
+    </div>
+  </div>
+</section>
+
+<!-- Products Preview (6 only) -->
+<section class="prods" id="products">
+  <div class="w">
+    <div class="sh rv">
+      <div class="ey">منتجاتنا</div>
+      <h2>أجهزتنا المتاحة</h2>
+      <p>تشكيلة من اللاب توب والديسك توب بأفضل الأسعار — كاش أو تقسيط مريح لمدة 12 شهر</p>
+    </div>
+
+    <div class="prod-grid">
+
+      <!-- لاب توب 1 -->
+      <div class="pc rv" style="transition-delay:.05s">
+        <div class="pimg">💻<span class="pbdg">i3-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i3 الجيل السابع</div>
+          <div class="psps"><span class="psp">🔧 i3-7</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 HDD</span></div>
+          <div class="pft">
+            <div class="ppr">5,000 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i3-7" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير</div>
+        </div>
+      </div>
+
+      <!-- لاب توب 2 -->
+      <div class="pc rv" style="transition-delay:.1s">
+        <div class="pimg">💻<span class="pbdg nw">i5-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل السابع</div>
+          <div class="psps"><span class="psp">🔧 i5-7</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 256 SSD</span></div>
+          <div class="pft">
+            <div class="ppr">7,000 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5-7" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير</div>
+        </div>
+      </div>
+
+      <!-- لاب توب 3 -->
+      <div class="pc rv" style="transition-delay:.15s">
+        <div class="pimg">💻<span class="pbdg nw">i5-8</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل الثامن</div>
+          <div class="psps"><span class="psp">🔧 i5-8</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 SSD</span></div>
+          <div class="pft">
+            <div class="ppr">8,000 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5-8" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير</div>
+        </div>
+      </div>
+
+      <!-- كيسة 1 -->
+      <div class="pc rv" style="transition-delay:.2s">
+        <div class="pimg">🖥️<span class="pbdg">i3-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">ديسك توب</div>
+          <div class="pnm">كيسة i3 الجيل الرابع + شاشة 22"</div>
+          <div class="psps"><span class="psp">🔧 i3-4</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span><span class="psp">🖥 22"</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، كابلات</div>
+          <div class="pft">
+            <div class="ppr">5,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i3-4" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير</div>
+        </div>
+      </div>
+
+      <!-- كيسة 2 -->
+      <div class="pc rv" style="transition-delay:.25s">
+        <div class="pimg">🖥️<span class="pbdg nw">i4-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">ديسك توب</div>
+          <div class="pnm">كيسة i4 الجيل الرابع + شاشة 22"</div>
+          <div class="psps"><span class="psp">🔧 i4-4</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span><span class="psp">🖥 22"</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، كابلات</div>
+          <div class="pft">
+            <div class="ppr">5,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i4-4" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير</div>
+        </div>
+      </div>
+
+      <!-- كيسة 3 -->
+      <div class="pc rv" style="transition-delay:.3s">
+        <div class="pimg">🖥️<span class="pbdg nw">i3-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">ديسك توب</div>
+          <div class="pnm">كيسة i3 الجيل السابع + شاشة 22"</div>
+          <div class="psps"><span class="psp">🔧 i3-7</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span><span class="psp">🖥 22"</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، كابلات</div>
+          <div class="pft">
+            <div class="ppr">6,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i3-7" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- More Button -->
+    <div style="text-align:center;margin-top:40px">
+      <a href="products.html" class="more-btn rv">
+        🛒 عرض كل المنتجات
+        <span style="font-size:12px;opacity:.7;display:block;margin-top:3px">لاب توب + كيسة + شاشات — 39 منتج متاح</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Why Us -->
+<section class="why">
+  <div class="w">
+    <div class="sh rv"><div class="ey">لماذا MASTER</div><h2>خدمة تستاهل ثقتك</h2><p>نلتزم بتقديم أفضل تجربة تسوق للكمبيوتر في مصر</p></div>
+    <div class="wg">
+      <div class="wc rv" style="transition-delay:.05s"><span class="wico">🛡️</span><div class="wtt">ضمان معتمد</div><div class="wd">جميع المنتجات بضمان رسمي حتى 3 شهر مع خدمة صيانة سريعة</div></div>
+      <div class="wc rv" style="transition-delay:.1s"><span class="wico">🚀</span><div class="wtt">توصيل سريع</div><div class="wd">توصيل لجميع محافظات مصر خلال 24–48 ساعة</div></div>
+      <div class="wc rv" style="transition-delay:.15s"><span class="wico">💳</span><div class="wtt">تقسيط مريح</div><div class="wd">تقسيط بدون تعقيدات حتى 12 شهر بمقدم بسيط</div></div>
+      <div class="wc rv" style="transition-delay:.2s"><span class="wico">📞</span><div class="wtt">دعم فني</div><div class="wd">فريق متخصص جاهز لمساعدتك على مدار الساعة عبر واتساب</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testi">
+  <div class="w">
+    <div class="sh rv"><div class="ey">آراء العملاء</div><h2>ماذا يقولون عنا</h2></div>
+    <div class="tg">
+      <div class="tc rv" style="transition-delay:.05s"><div class="tst">★★★★★</div><p class="ttx">دي مش أول مرة أتعامل معاهم، أنا اشتريت جهازين منهم قبل كده والتجربة كانت كويسة جداً.
+حتى في فترة حصل عندي تأخير في دفع الأقساط بسبب السفر الكتير ووجودي برا معظم الوقت، ومع ذلك ماكانش في أي غرامة تأخير، وده بصراحة شيء نادر ومش موجود في أماكن كتير.</p><div class="tau"><div class="tav">👨</div><div><div class="tnm">عبدالرحمن اشرف </div><div class="tro"> محاسب في شركة بيتي</div></div></div></div>
+      <div class="tc rv" style="transition-delay:.1s"><div class="tst">★★★★★</div><p class="ttx">من أفضل الأماكن اللي اتعاملت معاها في مجال الكمبيوتر.
+أنا اشتريت منهم جهاز أونلاين قبل ما يفتحوا الفرع هنا أصلاً، والتعامل وقتها كان محترم جدًا. الأسعار كويسة،</p><div class="tau"><div class="tav">👩</div><div><div class="tnm">استاذ محمد عاطف</div><div class="tro">مدرس مادة الكمياء للثانويه العامه</div></div></div></div>
+      <div class="tc rv" style="transition-delay:.15s"><div class="tst">★★★★☆</div><p class="ttx">التوصيل كان سريع جداً والجهاز وصل بحالة ممتازة،   </p><div class="tau"><div class="tav">👨</div><div><div class="tnm">خالد إبراهيم</div><div class="tro">صاحب محل ملابس</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta" id="contact">
+  <h2>جاهز تطلب جهازك؟</h2>
+  <p>تواصل معنا الآن وهنساعدك تلاقي الجهاز المناسب بأفضل سعر</p>
+  <div class="cc">
+    <a class="wabig" href="https://wa.me/201007387372" target="_blank">💬 تواصل على واتساب — 01007387372</a>
+    <a class="btno" href="#cats">🛒 تصفح التصنيفات</a>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="fi">
+    <div class="fg">
+      <div class="fbr">
+        <div class="lt2">MASTER</div>
+        <div class="ls2">Computer Store · Cairo, Egypt</div>
+        <p>متجرك الأول للكمبيوتر في مصر — لاب توب، ديسك توب، إكسسوارات وقطع غيار بأفضل الأسعار وأفضل خدمة.</p>
+        <div class="fsoc">
+          <a class="sb" href="https://wa.me/201007387372" target="_blank">💬</a>
+          <a class="sb" href="#" target="_blank">📘</a>
+          <a class="sb" href="#" target="_blank">📸</a>
+          <a class="sb" href="#" target="_blank">🐦</a>
+        </div>
+      </div>
+      <div class="fcol"><h4>التصنيفات</h4><ul><li><a href="#">لاب توب</a></li><li><a href="#">ديسك توب</a></li><li><a href="#">شاشات</a></li><li><a href="#">طابعات</a></li><li><a href="#">إكسسوارات</a></li><li><a href="#">قطع غيار</a></li></ul></div>
+      <div class="fcol"><h4>روابط سريعة</h4><ul><li><a href="#">الرئيسية</a></li><li><a href="#calc">التقسيط</a></li><li><a href="#">الضمان</a></li><li><a href="#">الدعم الفني</a></li></ul></div>
+      <div class="fcol"><h4>تواصل معنا</h4><ul><li><a href="tel:01007387372">📞 01007387372</a></li><li><a href="https://wa.me/201007387372">💬 واتساب</a></li><li><a href="#">📍 ابوالمطامير مساكن الاصلاع الزراعي بجوار Ai School  </a></li><li><a href="#">🕐 9 ص – 10 م يومياً</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2025 MASTER Computer Store — جميع الحقوق محفوظة</span><span>Developed by Eng - Hossam Magdy</span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

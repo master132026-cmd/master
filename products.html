@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASTER — كل المنتجات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-bg"><div class="grid"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
+<!-- Mobile Nav -->
+<div class="mnav" id="mnav">
+  <button class="mcls" onclick="tnav()">✕</button>
+  <a href="index.html" style="animation-delay:.1s" onclick="tnav()">الرئيسية</a>
+  <a href="index.html#cats" style="animation-delay:.2s" onclick="tnav()">التصنيفات</a>
+  <a href="products.html" style="animation-delay:.25s" onclick="tnav()">المنتجات</a>
+  <a href="index.html#calc" style="animation-delay:.3s" onclick="tnav()">التقسيط</a>
+  <a href="index.html#contact" style="animation-delay:.4s" onclick="tnav()">تواصل معنا</a>
+</div>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="ti">
+    <div>📞 <a href="tel:01007387372">01007387372</a><span style="margin:0 12px;opacity:.3">|</span>📍 القاهرة — مصر</div>
+    <div class="soc">
+      <a href="https://wa.me/201007387372" target="_blank">💬</a>
+      <a href="#" target="_blank">📘</a>
+      <a href="#" target="_blank">📸</a>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="ni">
+    <a class="nlogo" href="index.html">
+      <div class="ring">💎</div>
+      <div><span class="lt">MASTER</span><span class="ls">Computer Store</span></div>
+    </a>
+    <ul class="nlinks">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="index.html#cats">التصنيفات</a></li>
+      <li><a href="products.html" class="act">المنتجات</a></li>
+      <li><a href="index.html#calc">التقسيط</a></li>
+      <li><a href="index.html#contact">تواصل معنا</a></li>
+    </ul>
+    <div class="nacts">
+      <button class="nbtn">🔍 بحث</button>
+      <button class="nbtn">🛒 السلة <span class="bdg">3</span></button>
+      <a class="nwa" href="https://wa.me/201007387372" target="_blank">💬 واتساب</a>
+    </div>
+    <button class="ham" onclick="tnav()">☰</button>
+  </div>
+</nav>
+
+<!-- Page Header -->
+<div class="page-header">
+  <div class="w" style="max-width:1200px;margin:0 auto">
+    <div class="ph-bc"><a href="index.html">الرئيسية</a> <span>›</span> <span class="act">كل المنتجات</span></div>
+    <h1 class="ph-title">كل المنتجات</h1>
+    <p class="ph-sub">لاب توب، كمبيوتر كيسة، Motherboard، شاشات — بأفضل الأسعار مع إمكانية التقسيط</p>
+  </div>
+</div>
+
+<!-- Products Page -->
+<section class="prods" style="padding-top:36px">
+  <div class="w">
+
+    <!-- Filter Tabs -->
+    <div class="cat-tabs-wrap">
+      <button class="pftab active" onclick="filterProds('all',this)" data-cat="all">
+        🗂 الكل <span class="ftcount" id="cnt-all">39</span>
+      </button>
+      <button class="pftab" onclick="filterProds('laptop',this)" data-cat="laptop">
+        💻 لاب توب <span class="ftcount" id="cnt-laptop">16</span>
+      </button>
+      <button class="pftab" onclick="filterProds('desktop',this)" data-cat="desktop">
+        🖥️ كمبيوتر كيسة <span class="ftcount" id="cnt-desktop">12</span>
+      </button>
+      <button class="pftab coming" onclick="filterProds('motherboard',this)" data-cat="motherboard">
+        🔌 Motherboard <span class="ftcount soon-tag">قريباً</span>
+      </button>
+      <button class="pftab" onclick="filterProds('monitor',this)" data-cat="monitor">
+        🖵 شاشات <span class="ftcount" id="cnt-monitor">11</span>
+      </button>
+    </div>
+
+    <!-- Count bar -->
+    <div style="margin-bottom:22px">
+      <span class="count-bar"><span id="count-txt">عرض 39 منتج</span></span>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="prod-grid" id="prod-grid">
+
+      <!-- ═══ لاب توب — بسعر أولاً ═══ -->
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.05s">
+        <div class="pimg">💻<span class="pbdg">i3-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i3 الجيل السابع</div>
+          <div class="psps"><span class="psp">🔧 i3-7</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 HDD</span></div>
+          <div class="pft">
+            <div class="ppr">5,000 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i3-7 — سعر الكاش 5000 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.1s">
+        <div class="pimg">💻<span class="pbdg nw">i5-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل السابع</div>
+          <div class="psps"><span class="psp">🔧 i5-7</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 256 SSD</span></div>
+          <div class="pft">
+            <div class="ppr">7,000 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5-7 — سعر الكاش 7000 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.15s">
+        <div class="pimg">💻<span class="pbdg nw">i5-8</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل الثامن</div>
+          <div class="psps"><span class="psp">🔧 i5-8</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 SSD</span></div>
+          <div class="pft">
+            <div class="ppr">8,000 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5-8 — سعر الكاش 8000 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.2s">
+        <div class="pimg">💻<span class="pbdg" style="background:rgba(124,58,237,.85)">Ryzen 5</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب AMD Ryzen 5</div>
+          <div class="psps"><span class="psp">🔧 Ryzen 5</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 256 SSD</span></div>
+          <div class="pft">
+            <div class="ppr">10,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب Ryzen 5 — سعر الكاش 10500 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <!-- لاب توب بدون سعر -->
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.25s">
+        <div class="pimg">💻<span class="pbdg">i3-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i3 الجيل الرابع</div>
+          <div class="psps"><span class="psp">🔧 i3-4</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 320 HDD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i3 الجيل الرابع" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.3s">
+        <div class="pimg">💻<span class="pbdg nw">i5-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل الرابع</div>
+          <div class="psps"><span class="psp">🔧 i5-4</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 500 HDD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5 الجيل الرابع" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.35s">
+        <div class="pimg">💻<span class="pbdg nw">i5-5</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل الخامس</div>
+          <div class="psps"><span class="psp">🔧 i5-5</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 500 HDD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5 الجيل الخامس" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.4s">
+        <div class="pimg">💻<span class="pbdg nw">i5-6</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل السادس</div>
+          <div class="psps"><span class="psp">🔧 i5-6</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 256 SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5 الجيل السادس" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.45s">
+        <div class="pimg">💻<span class="pbdg" style="background:rgba(37,99,235,.85)">i3-6</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i3 الجيل السادس</div>
+          <div class="psps"><span class="psp">🔧 i3-6</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i3 الجيل السادس" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.5s">
+        <div class="pimg">💻<span class="pbdg" style="background:rgba(37,99,235,.85)">i5-8</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل الثامن — نسخة ثانية</div>
+          <div class="psps"><span class="psp">🔧 i5-8</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 1 TB HDD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5-8 4GB 1TB" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.55s">
+        <div class="pimg">💻<span class="pbdg nw">i7-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i7 الجيل السابع</div>
+          <div class="psps"><span class="psp">🔧 i7-7</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 256 SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i7 الجيل السابع" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.6s">
+        <div class="pimg">💻<span class="pbdg nw">i7-8</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i7 الجيل الثامن</div>
+          <div class="psps"><span class="psp">🔧 i7-8</span><span class="psp">💾 16 GB RAM</span><span class="psp">💿 512 SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i7 الجيل الثامن 16GB" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.65s">
+        <div class="pimg">💻<span class="pbdg" style="background:rgba(37,99,235,.85)">i5-10</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i5 الجيل العاشر</div>
+          <div class="psps"><span class="psp">🔧 i5-10</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 512 SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i5 الجيل العاشر" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.7s">
+        <div class="pimg">💻<span class="pbdg" style="background:rgba(37,99,235,.85)">i7-10</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i7 الجيل العاشر</div>
+          <div class="psps"><span class="psp">🔧 i7-10</span><span class="psp">💾 16 GB RAM</span><span class="psp">💿 512 SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i7 الجيل العاشر 16GB" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.75s">
+        <div class="pimg">💻<span class="pbdg" style="background:rgba(124,58,237,.85)">Ryzen 7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب AMD Ryzen 7</div>
+          <div class="psps"><span class="psp">🔧 Ryzen 7</span><span class="psp">💾 16 GB RAM</span><span class="psp">💿 512 SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب Ryzen 7 16GB" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="laptop" style="transition-delay:.8s">
+        <div class="pimg">💻<span class="pbdg" style="background:rgba(124,58,237,.85)">i9-11</span></div>
+        <div class="pbody">
+          <div class="pbrnd">لاب توب</div>
+          <div class="pnm">لاب توب i9 الجيل الحادي عشر</div>
+          <div class="psps"><span class="psp">🔧 i9-11</span><span class="psp">💾 32 GB RAM</span><span class="psp">💿 1 TB SSD</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن لاب توب i9 الجيل الحادي عشر 32GB" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <!-- ═══ كمبيوتر كيسة — بسعر أولاً ═══ -->
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.05s">
+        <div class="pimg">🖥️<span class="pbdg">i3-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i3 الجيل الرابع + شاشة 22"</div>
+          <div class="psps"><span class="psp">🔧 i3-4</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span><span class="psp">🖥 22"</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr">5,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i3-4 — سعر الكاش 5500 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة والشاشة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.1s">
+        <div class="pimg">🖥️<span class="pbdg nw">i4-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i4 الجيل الرابع + شاشة 22"</div>
+          <div class="psps"><span class="psp">🔧 i4-4</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span><span class="psp">🖥 22"</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr">5,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i4-4 — سعر الكاش 5500 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة والشاشة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.15s">
+        <div class="pimg">🖥️<span class="pbdg nw">i3-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i3 الجيل السابع + شاشة 22"</div>
+          <div class="psps"><span class="psp">🔧 i3-7</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span><span class="psp">🖥 22"</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr">6,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i3-7 — سعر الكاش 6500 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة والشاشة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.2s">
+        <div class="pimg">🖥️<span class="pbdg" style="background:rgba(37,99,235,.85)">i5-6</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i5 الجيل السادس + شاشة 22"</div>
+          <div class="psps"><span class="psp">🔧 i5-6</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 500 HDD</span><span class="psp">🖥 22"</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr">7,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i5-6 — سعر الكاش 7500 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة والشاشة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.25s">
+        <div class="pimg">🖥️<span class="pbdg">i3-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">HP Core i3 الجيل الرابع</div>
+          <div class="psps"><span class="psp">🔧 i3-4</span><span class="psp">💾 4 GB RAM</span></div>
+          <div class="pft">
+            <div class="ppr">3,350 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن HP Core i3 الجيل الرابع — 3350 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.3s">
+        <div class="pimg">🖥️<span class="pbdg nw">i5-4</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">HP Core i5 الجيل الرابع</div>
+          <div class="psps"><span class="psp">🔧 i5-4</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 128 SSD</span></div>
+          <div class="pft">
+            <div class="ppr">3,750 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن HP Core i5 الجيل الرابع — 3750 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.35s">
+        <div class="pimg">🖥️<span class="pbdg" style="background:rgba(37,99,235,.85)">i5-6</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">HP Core i5 الجيل السادس</div>
+          <div class="psps"><span class="psp">🔧 i5-6</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 500 HDD</span></div>
+          <div class="pft">
+            <div class="ppr">5,000 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن HP Core i5 الجيل السادس — 5000 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <!-- كيسات بدون سعر -->
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.4s">
+        <div class="pimg">🖥️<span class="pbdg">i3-5</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i3 الجيل الخامس</div>
+          <div class="psps"><span class="psp">🔧 i3-5</span><span class="psp">💾 4 GB RAM</span><span class="psp">💿 500 HDD</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i3 الجيل الخامس" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.45s">
+        <div class="pimg">🖥️<span class="pbdg nw">i5-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i5 الجيل السابع</div>
+          <div class="psps"><span class="psp">🔧 i5-7</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 256 SSD</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i5 الجيل السابع" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.5s">
+        <div class="pimg">🖥️<span class="pbdg" style="background:rgba(37,99,235,.85)">i7-7</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i7 الجيل السابع</div>
+          <div class="psps"><span class="psp">🔧 i7-7</span><span class="psp">💾 16 GB RAM</span><span class="psp">💿 512 SSD</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i7 الجيل السابع" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.55s">
+        <div class="pimg">🖥️<span class="pbdg nw">i5-8</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i5 الجيل الثامن</div>
+          <div class="psps"><span class="psp">🔧 i5-8</span><span class="psp">💾 8 GB RAM</span><span class="psp">💿 256 SSD</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i5 الجيل الثامن" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="desktop" style="transition-delay:.6s">
+        <div class="pimg">🖥️<span class="pbdg" style="background:rgba(124,58,237,.85)">i7-9</span></div>
+        <div class="pbody">
+          <div class="pbrnd">كمبيوتر كيسة</div>
+          <div class="pnm">كيسة i7 الجيل التاسع</div>
+          <div class="psps"><span class="psp">🔧 i7-9</span><span class="psp">💾 16 GB RAM</span><span class="psp">💿 1 TB SSD</span></div>
+          <div style="margin-bottom:10px;font-size:11px;color:var(--wdim)">✔ ماوس، كيبورد، سماعات، انتينه نت، كابلات</div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن كيسة i7 الجيل التاسع" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | 3 شهور سوفتوير | يمكن تزويد الرام والمساحة</div>
+        </div>
+      </div>
+
+      <!-- ═══ شاشات — بسعر أولاً ═══ -->
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.05s">
+        <div class="pimg">🖵<span class="pbdg">19"</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة 19 بوصة</div>
+          <div class="psps"><span class="psp">📐 19 بوصة</span></div>
+          <div class="pft">
+            <div class="ppr">1,250 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة 19 بوصة — 1250 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | متوافق مع جميع الأجهزة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.1s">
+        <div class="pimg">🖵<span class="pbdg nw">22"</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة 22 بوصة</div>
+          <div class="psps"><span class="psp">📐 22 بوصة</span></div>
+          <div class="pft">
+            <div class="ppr">1,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة 22 بوصة — 1500 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | متوافق مع جميع الأجهزة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.15s">
+        <div class="pimg">🖵<span class="pbdg nw">22" HDMI</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة 22 بوصة HDMI</div>
+          <div class="psps"><span class="psp">📐 22 بوصة</span><span class="psp">🔌 HDMI</span></div>
+          <div class="pft">
+            <div class="ppr">1,600 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة 22 بوصة HDMI — 1600 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | متوافق مع جميع الأجهزة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.2s">
+        <div class="pimg">🖵<span class="pbdg" style="background:rgba(37,99,235,.85)">24"</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة 24 بوصة</div>
+          <div class="psps"><span class="psp">📐 24 بوصة</span></div>
+          <div class="pft">
+            <div class="ppr">1,650 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة 24 بوصة — 1650 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | متوافق مع جميع الأجهزة</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.25s">
+        <div class="pimg">🖵<span class="pbdg" style="background:rgba(124,58,237,.85)">24" FL</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة 24 بوصة Frameless</div>
+          <div class="psps"><span class="psp">📐 24 بوصة</span><span class="psp">✨ Frameless</span></div>
+          <div class="pft">
+            <div class="ppr">2,500 <span style="font-size:13px;color:var(--wdim)">ج</span></div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة 24 بوصة Frameless — 2500 جنيه" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | تصميم بدون إطار | متوافق مع جميع الأجهزة</div>
+        </div>
+      </div>
+
+      <!-- شاشات بدون سعر -->
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.3s">
+        <div class="pimg">🖵<span class="pbdg" style="background:rgba(220,38,38,.85)">144Hz</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة Gaming 27 بوصة 144Hz</div>
+          <div class="psps"><span class="psp">📐 27 بوصة</span><span class="psp">⚡ 144Hz</span><span class="psp">🔌 HDMI + DP</span><span class="psp">🎮 Gaming</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة Gaming 27 بوصة 144Hz" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | رفريش عالي للألعاب | استجابة 1ms</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.35s">
+        <div class="pimg">🖵<span class="pbdg" style="background:rgba(220,38,38,.85)">165Hz</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة Gaming 24 بوصة 165Hz IPS</div>
+          <div class="psps"><span class="psp">📐 24 بوصة</span><span class="psp">⚡ 165Hz</span><span class="psp">🎨 IPS Panel</span><span class="psp">🎮 Gaming</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة Gaming 24 بوصة 165Hz IPS" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | ألوان واسعة | مثالي للألعاب والتصميم</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.4s">
+        <div class="pimg">🖵<span class="pbdg" style="background:rgba(37,99,235,.85)">4K</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة 4K IPS 27 بوصة</div>
+          <div class="psps"><span class="psp">📐 27 بوصة</span><span class="psp">🎨 4K UHD</span><span class="psp">🖼 IPS Panel</span><span class="psp">🔌 HDMI 2.0</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة 4K IPS 27 بوصة" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | دقة خارقة | مثالي للتصميم والمونتاج</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.45s">
+        <div class="pimg">🖵<span class="pbdg" style="background:rgba(124,58,237,.85)">Curved</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة منحنية Curved 27 بوصة</div>
+          <div class="psps"><span class="psp">📐 27 بوصة</span><span class="psp">🌀 Curved 1500R</span><span class="psp">⚡ 75Hz</span><span class="psp">🔌 HDMI</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة Curved 27 بوصة" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | تجربة غمر كاملة | تصميم أنيق</div>
+        </div>
+      </div>
+
+      <div class="pc rv prod-item" data-cat="monitor" style="transition-delay:.5s">
+        <div class="pimg">🖵<span class="pbdg" style="background:rgba(124,58,237,.85)">32" CRV</span></div>
+        <div class="pbody">
+          <div class="pbrnd">شاشات</div>
+          <div class="pnm">شاشة Curved Gaming 32 بوصة 144Hz</div>
+          <div class="psps"><span class="psp">📐 32 بوصة</span><span class="psp">🌀 Curved</span><span class="psp">⚡ 144Hz</span><span class="psp">🎮 Gaming</span></div>
+          <div class="pft">
+            <div class="ppr" style="font-size:13px;color:var(--wdim)">تواصل للسعر</div>
+            <a class="pbuy" href="https://wa.me/201007387372?text=استفسار عن شاشة Curved Gaming 32 بوصة 144Hz" target="_blank">💬 اطلب الآن</a>
+          </div>
+          <div style="margin-top:7px;font-size:11px;color:var(--wdim);opacity:.7">⚡ ضمان شهر استبدال | أكبر شاشة Gaming في التشكيلة | تجربة لا مثيل لها</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Empty State (Motherboard only) -->
+    <div class="empty-state" id="empty-state" style="display:none">
+      <div class="es-icon" id="es-icon">📦</div>
+      <h3 id="es-title">قريباً — تحت الإعداد</h3>
+      <p id="es-sub">بنجمع أفضل المنتجات لهذا القسم — تواصل معنا دلوقتي لو محتاج حاجة</p>
+      <a class="wabig" href="https://wa.me/201007387372?text=استفسار عن منتجات" target="_blank" style="display:inline-flex;margin-top:4px">💬 تواصل على واتساب</a>
+    </div>
+
+    <!-- Bottom CTA -->
+    <div id="wa-cta" style="text-align:center;margin-top:40px;padding:28px;background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:20px">
+      <p style="font-size:15px;color:var(--wdim);margin-bottom:14px">مش لاقي اللي بتدور عليه؟ تواصل معنا وهنساعدك تلاقي جهازك المناسب</p>
+      <a class="wabig" href="https://wa.me/201007387372" target="_blank">💬 تواصل على واتساب — 01007387372</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Calculator Section -->
+<section id="calc" style="padding:60px 0">
+  <div class="w" style="max-width:1200px;margin:0 auto">
+    <div class="rv" style="text-align:center;margin-bottom:36px">
+      <div style="display:inline-block;background:rgba(99,102,241,.15);border:1px solid rgba(99,102,241,.3);border-radius:999px;padding:6px 18px;font-size:12px;color:#a5b4fc;margin-bottom:14px;letter-spacing:.08em">💳 احسب قسطك</div>
+      <h2 style="font-size:clamp(1.6rem,4vw,2.3rem);font-weight:800;margin-bottom:10px">حاسبة التقسيط</h2>
+      <p style="color:var(--wdim);font-size:15px">أدخل سعر الجهاز وعدد الأشهر واعرف القسط الشهري فوراً</p>
+    </div>
+    <div class="rv" style="max-width:520px;margin:0 auto;background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:24px;padding:32px 28px">
+      <div style="margin-bottom:18px">
+        <label style="display:block;font-size:13px;color:var(--wdim);margin-bottom:7px">💰 سعر الجهاز (جنيه)</label>
+        <input id="mcp" type="number" placeholder="مثال: 5000" style="width:100%;padding:13px 16px;background:rgba(255,255,255,.06);border:1px solid var(--border);border-radius:12px;color:#fff;font-size:15px;font-family:inherit;box-sizing:border-box;outline:none" />
+      </div>
+      <div style="margin-bottom:22px">
+        <label style="display:block;font-size:13px;color:var(--wdim);margin-bottom:7px">📅 عدد الأشهر (1–12)</label>
+        <input id="mcm" type="number" min="1" max="12" placeholder="مثال: 12" style="width:100%;padding:13px 16px;background:rgba(255,255,255,.06);border:1px solid var(--border);border-radius:12px;color:#fff;font-size:15px;font-family:inherit;box-sizing:border-box;outline:none" />
+      </div>
+      <button onclick="mcc()" style="width:100%;padding:14px;background:linear-gradient(135deg,#6366f1,#8b5cf6);border:none;border-radius:12px;color:#fff;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit">🧮 احسب القسط</button>
+      <div id="mce" style="margin-top:14px;padding:11px 14px;background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:10px;color:#fca5a5;font-size:13px;display:none"></div>
+      <div id="mcr" style="margin-top:18px;display:none">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div style="background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:14px;padding:16px;text-align:center">
+            <div style="font-size:11px;color:var(--wdim);margin-bottom:6px">المقدم (25%)</div>
+            <div id="mcd" style="font-size:20px;font-weight:800;color:#a5b4fc"></div>
+          </div>
+          <div style="background:rgba(99,102,241,.1);border:1px solid rgba(99,102,241,.3);border-radius:14px;padding:16px;text-align:center">
+            <div style="font-size:11px;color:var(--wdim);margin-bottom:6px">القسط الشهري</div>
+            <div id="mcmo" style="font-size:20px;font-weight:800;color:#c4b5fd"></div>
+          </div>
+        </div>
+        <p style="text-align:center;font-size:11px;color:var(--wdim);margin-top:12px;opacity:.7">* الأسعار تقريبية | تواصل معنا للتفاصيل الكاملة</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="fi">
+    <div class="fg">
+      <div class="fbr">
+        <div class="lt2">MASTER</div>
+        <div class="ls2">Computer Store · Cairo, Egypt</div>
+        <p>متجرك الأول للكمبيوتر في مصر — لاب توب، ديسك توب، إكسسوارات وقطع غيار بأفضل الأسعار وأفضل خدمة.</p>
+        <div class="fsoc">
+          <a class="sb" href="https://wa.me/201007387372" target="_blank">💬</a>
+          <a class="sb" href="#" target="_blank">📘</a>
+          <a class="sb" href="#" target="_blank">📸</a>
+          <a class="sb" href="#" target="_blank">🐦</a>
+        </div>
+      </div>
+      <div class="fcol"><h4>التصنيفات</h4><ul><li><a href="products.html?cat=laptop">لاب توب</a></li><li><a href="products.html?cat=desktop">كمبيوتر كيسة</a></li><li><a href="products.html?cat=monitor">شاشات</a></li><li><a href="products.html?cat=motherboard">Motherboard</a></li></ul></div>
+      <div class="fcol"><h4>روابط سريعة</h4><ul><li><a href="index.html">الرئيسية</a></li><li><a href="index.html#calc">التقسيط</a></li><li><a href="#">الضمان</a></li><li><a href="#">الدعم الفني</a></li></ul></div>
+      <div class="fcol"><h4>تواصل معنا</h4><ul><li><a href="tel:01007387372">📞 01007387372</a></li><li><a href="https://wa.me/201007387372">💬 واتساب</a></li><li><a href="#">📍 القاهرة، مصر</a></li><li><a href="#">🕐 9 ص – 10 م يومياً</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2025 MASTER Computer Store — جميع الحقوق محفوظة</span><span>صُنع بـ ❤️ في مصر</span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
