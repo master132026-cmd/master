@@ -165,6 +165,15 @@ body{font-family:'Segoe UI','Tahoma','Arial',sans-serif;background:var(--navy);c
 .pftab:hover{border-color:var(--borderhi);color:#fff}
 .pftab.active{background:#fff;color:var(--navy);border-color:#fff;font-weight:800}
 
+/* ─ CALCULATOR METHOD TOGGLE ─ */
+.method-toggle{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:2px}
+.mtbtn{background:rgba(255,255,255,.05);border:1px solid var(--border);color:var(--wdim);border-radius:10px;padding:10px 12px;font-family:'Segoe UI','Tahoma','Arial',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:all .22s;text-align:center}
+.mtbtn:hover{border-color:var(--borderhi);color:#fff}
+.mtbtn.active{background:#fff;color:var(--navy);border-color:#fff;font-weight:800}
+.lbl-hint{font-size:10px;font-weight:400;color:var(--wdim);letter-spacing:0;text-transform:none}
+.pct-preview{margin-top:7px;padding:7px 12px;background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.25);border-radius:8px;font-size:12px;color:var(--wdim)}
+.pct-preview strong{color:#fbbf24}
+
 /* ─ CALCULATOR ─ */
 .calcs{position:relative;z-index:1;padding:60px 24px}
 .calci{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
