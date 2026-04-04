@@ -154,6 +154,7 @@ function mcc() {
   // Update results — show only what client needs to see
   msv('mcd', dn);
   msv('mcmo', monthly);
+  msv('mctotal', dn + monthly * m);
 
   const r = document.getElementById('mcr');
   r.classList.remove('show');
